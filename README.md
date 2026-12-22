@@ -6,11 +6,11 @@
 
 ## 话题索引
 
-| 话题 | 内容 | 状态 |
-| --- | --- | --- |
-| 电子书 | [ebook-treasure-chest](https://github.com/guangzhu-li/ebook-treasure-chest)：帆书、微信读书、京东读书、喜马拉雅等平台的电子书链接合集 | 已有（fork，仅链接引用） |
-| 知识管理 | [知识管理笔记](knowledge-management/README.md)：我的第二大脑、Obsidian 目录结构、输入输出流程 | 整理中 |
-| 教育 | 教育类观点与资料 | 待整理 |
+| 话题 | 资料 / 入口 | 说明 | 状态 |
+| --- | --- | --- | --- |
+| 电子书 | [ebook-treasure-chest](https://github.com/guangzhu-li/ebook-treasure-chest)（fork） | 帆书、微信读书、京东读书、喜马拉雅等平台的电子书链接合集 | 已收藏，仅链接引用 |
+| 知识管理 | [知识管理笔记](knowledge-management/README.md) | 我的第二大脑、Obsidian 目录结构、输入输出流程 | 整理中 |
+| 教育 | 待补 | 教育类观点与资料 | 待整理 |
 
 ## 待读清单
 
